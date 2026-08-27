@@ -1,0 +1,14 @@
+D:\Lập trình.net\bai3.1\bai3.1\bin\Debug\net10.0\bai3.1.exe
+D:\Lập trình.net\bai3.1\bai3.1\bin\Debug\net10.0\bai3.1.deps.json
+D:\Lập trình.net\bai3.1\bai3.1\bin\Debug\net10.0\bai3.1.runtimeconfig.json
+D:\Lập trình.net\bai3.1\bai3.1\bin\Debug\net10.0\bai3.1.dll
+D:\Lập trình.net\bai3.1\bai3.1\bin\Debug\net10.0\bai3.1.pdb
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.AssemblyInfoInputs.cache
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.AssemblyInfo.cs
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.csproj.CoreCompileInputs.cache
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.dll
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\refint\bai3.1.dll
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.pdb
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\bai3.1.genruntimeconfig.cache
+D:\Lập trình.net\bai3.1\bai3.1\obj\Debug\net10.0\ref\bai3.1.dll

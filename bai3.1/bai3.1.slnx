@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../bai3.2/bai3.2.csproj" />
+  <Project Path="../bai3.3/bai3.3.csproj" />
+  <Project Path="../bai3.4/bai3.4.csproj" />
+  <Project Path="bai3.1/bai3.1.csproj" />
+</Solution>
